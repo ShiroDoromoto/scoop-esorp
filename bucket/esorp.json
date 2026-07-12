@@ -5,12 +5,12 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/ShiroDoromoto/esorp/releases/download/v0.1.0/esorp_0.1.0_windows_amd64.zip",
-      "hash": "c74865c8a0514e03b6a7bcde603ee117394aba20b441a74544122209ae3b6b74",
+      "hash": "47505d1810b44b5cd380840e162f646d4dbacf261142e0b2e734bb8043c43905",
       "bin": "esorp.exe"
     },
     "arm64": {
       "url": "https://github.com/ShiroDoromoto/esorp/releases/download/v0.1.0/esorp_0.1.0_windows_arm64.zip",
-      "hash": "a4d9d3018eb900eb5f913762e7018ef1efabd76e0883a5e4598e804f97a369a2",
+      "hash": "b9e66e21c422afd6b03b3b4393e2d6eeea4a3da1b82ac65b8a1a96bcba360e8f",
       "bin": "esorp.exe"
     }
   },
