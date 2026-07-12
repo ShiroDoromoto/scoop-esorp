@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "homepage": "https://github.com/ShiroDoromoto/esorp",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/ShiroDoromoto/esorp/releases/download/v0.1.0/esorp_0.1.0_windows_amd64.zip",
+      "hash": "c74865c8a0514e03b6a7bcde603ee117394aba20b441a74544122209ae3b6b74",
+      "bin": "esorp.exe"
+    },
+    "arm64": {
+      "url": "https://github.com/ShiroDoromoto/esorp/releases/download/v0.1.0/esorp_0.1.0_windows_arm64.zip",
+      "hash": "a4d9d3018eb900eb5f913762e7018ef1efabd76e0883a5e4598e804f97a369a2",
+      "bin": "esorp.exe"
+    }
+  },
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/ShiroDoromoto/esorp/releases/download/v$version/esorp_$version_windows_amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/ShiroDoromoto/esorp/releases/download/v$version/esorp_$version_windows_arm64.zip"
+      }
+    }
+  }
+}
